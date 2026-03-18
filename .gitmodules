@@ -1,0 +1,12 @@
+[submodule "plugins/lsp"]
+	path = plugins/lsp
+	url = https://github.com/lite-xl/lite-xl-lsp
+[submodule "libraries/widget"]
+	path = libraries/widget
+	url = https://github.com/lite-xl/lite-xl-widgets
+[submodule "plugins/lintplus"]
+	path = plugins/lintplus
+	url = https://github.com/liquidev/lintplus
+[submodule "plugins/modal"]
+	path = plugins/modal
+	url = https://codeberg.org/Mandarancio/lite-modal.git
